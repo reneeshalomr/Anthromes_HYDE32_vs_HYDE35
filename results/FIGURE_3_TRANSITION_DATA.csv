@@ -1,0 +1,27 @@
+old_anthrome,new_anthrome,cells,old_label,new_label
+54,43,12153,Inhabited drylands,Remote rangelands
+43,54,9234,Remote rangelands,Inhabited drylands
+54,42,8658,Inhabited drylands,Populated rangelands
+41,51,6597,Residential rangelands,Residential woodlands
+32,41,6548,Residential rainfed croplands,Residential rangelands
+42,52,5044,Populated rangelands,Populated woodlands
+42,54,4883,Populated rangelands,Inhabited drylands
+62,43,4460,Wild drylands,Remote rangelands
+33,42,4452,Populated croplands,Populated rangelands
+41,32,4369,Residential rangelands,Residential rainfed croplands
+32,33,4118,Residential rainfed croplands,Populated croplands
+34,43,3886,Remote croplands,Remote rangelands
+52,53,3767,Populated woodlands,Remote woodlands
+53,43,3706,Remote woodlands,Remote rangelands
+52,42,3620,Populated woodlands,Populated rangelands
+32,51,3563,Residential rainfed croplands,Residential woodlands
+54,41,3496,Inhabited drylands,Residential rangelands
+43,62,3430,Remote rangelands,Wild drylands
+51,32,3255,Residential woodlands,Residential rainfed croplands
+51,41,2819,Residential woodlands,Residential rangelands
+41,54,2664,Residential rangelands,Inhabited drylands
+53,52,2559,Remote woodlands,Populated woodlands
+43,53,2395,Remote rangelands,Remote woodlands
+42,33,2251,Populated rangelands,Populated croplands
+12,23,2020,Mixed settlements,Rainfed villages
+Other,Other,46236,Other,Other

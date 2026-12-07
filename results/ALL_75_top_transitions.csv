@@ -1,0 +1,235 @@
+old_anthrome,old_name,new_anthrome,new_name,transition,total_changed_cells,years_present,mean_cells_per_year,max_cells
+54,Inhabited drylands,43,Remote rangelands,Inhabited drylands → Remote rangelands,1456851,72,20234.041666666668,41568
+43,Remote rangelands,54,Inhabited drylands,Remote rangelands → Inhabited drylands,1051909,69,15245.057971014492,36858
+42,Populated rangelands,54,Inhabited drylands,Populated rangelands → Inhabited drylands,655425,67,9782.462686567163,21369
+54,Inhabited drylands,42,Populated rangelands,Inhabited drylands → Populated rangelands,632714,71,8911.464788732394,15816
+42,Populated rangelands,52,Populated woodlands,Populated rangelands → Populated woodlands,273711,65,4210.9384615384615,8578
+62,Wild drylands,43,Remote rangelands,Wild drylands → Remote rangelands,232096,71,3268.957746478873,6112
+32,Residential rainfed croplands,51,Residential woodlands,Residential rainfed croplands → Residential woodlands,230479,71,3246.1830985915494,5400
+51,Residential woodlands,32,Residential rainfed croplands,Residential woodlands → Residential rainfed croplands,214247,69,3105.0289855072465,5782
+42,Populated rangelands,43,Remote rangelands,Populated rangelands → Remote rangelands,197058,66,2985.7272727272725,6817
+41,Residential rangelands,51,Residential woodlands,Residential rangelands → Residential woodlands,190342,64,2974.09375,6597
+52,Populated woodlands,42,Populated rangelands,Populated woodlands → Populated rangelands,178796,69,2591.246376811594,4734
+43,Remote rangelands,42,Populated rangelands,Remote rangelands → Populated rangelands,177338,67,2646.8358208955224,7415
+54,Inhabited drylands,34,Remote croplands,Inhabited drylands → Remote croplands,177084,73,2425.8082191780823,6005
+53,Remote woodlands,52,Populated woodlands,Remote woodlands → Populated woodlands,169748,75,2263.306666666667,4835
+41,Residential rangelands,32,Residential rainfed croplands,Residential rangelands → Residential rainfed croplands,166433,65,2560.507692307692,5257
+43,Remote rangelands,62,Wild drylands,Remote rangelands → Wild drylands,160871,73,2203.7123287671234,6992
+32,Residential rainfed croplands,41,Residential rangelands,Residential rainfed croplands → Residential rangelands,156556,69,2268.927536231884,6548
+51,Residential woodlands,41,Residential rangelands,Residential woodlands → Residential rangelands,146925,67,2192.910447761194,3737
+52,Populated woodlands,53,Remote woodlands,Populated woodlands → Remote woodlands,142090,75,1894.5333333333333,4176
+43,Remote rangelands,53,Remote woodlands,Remote rangelands → Remote woodlands,141772,66,2148.060606060606,6258
+54,Inhabited drylands,41,Residential rangelands,Inhabited drylands → Residential rangelands,117165,73,1605,3496
+54,Inhabited drylands,32,Residential rainfed croplands,Inhabited drylands → Residential rainfed croplands,116494,73,1595.8082191780823,4529
+53,Remote woodlands,43,Remote rangelands,Remote woodlands → Remote rangelands,114358,70,1633.6857142857143,3707
+34,Remote croplands,43,Remote rangelands,Remote croplands → Remote rangelands,110953,69,1608.0144927536232,5687
+54,Inhabited drylands,33,Populated croplands,Inhabited drylands → Populated croplands,103648,72,1439.5555555555557,3914
+41,Residential rangelands,54,Inhabited drylands,Residential rangelands → Inhabited drylands,103426,66,1567.060606060606,3240
+33,Populated croplands,42,Populated rangelands,Populated croplands → Populated rangelands,102245,69,1481.8115942028985,4876
+33,Populated croplands,52,Populated woodlands,Populated croplands → Populated woodlands,96600,70,1380,2899
+32,Residential rainfed croplands,33,Populated croplands,Residential rainfed croplands → Populated croplands,93720,57,1644.2105263157894,4472
+42,Populated rangelands,33,Populated croplands,Populated rangelands → Populated croplands,92293,65,1419.8923076923077,4436
+34,Remote croplands,54,Inhabited drylands,Remote croplands → Inhabited drylands,90342,70,1290.6,2978
+41,Residential rangelands,43,Remote rangelands,Residential rangelands → Remote rangelands,78925,66,1195.8333333333333,2711
+53,Remote woodlands,61,Wild woodlands,Remote woodlands → Wild woodlands,76234,46,1657.2608695652175,12111
+52,Populated woodlands,33,Populated croplands,Populated woodlands → Populated croplands,76224,70,1088.9142857142858,2276
+43,Remote rangelands,34,Remote croplands,Remote rangelands → Remote croplands,72561,68,1067.0735294117646,2414
+34,Remote croplands,32,Residential rainfed croplands,Remote croplands → Residential rainfed croplands,67076,69,972.1159420289855,3190
+12,Mixed settlements,23,Rainfed villages,Mixed settlements → Rainfed villages,66131,68,972.5147058823529,2966
+23,Rainfed villages,12,Mixed settlements,Rainfed villages → Mixed settlements,62254,67,929.1641791044776,2015
+33,Populated croplands,54,Inhabited drylands,Populated croplands → Inhabited drylands,59514,71,838.2253521126761,2179
+32,Residential rainfed croplands,54,Inhabited drylands,Residential rainfed croplands → Inhabited drylands,55640,71,783.6619718309859,1876
+43,Remote rangelands,41,Residential rangelands,Remote rangelands → Residential rangelands,54236,68,797.5882352941177,1555
+12,Mixed settlements,24,Pastoral villages,Mixed settlements → Pastoral villages,53262,66,807,2561
+42,Populated rangelands,41,Residential rangelands,Populated rangelands → Residential rangelands,51818,55,942.1454545454545,1891
+34,Remote croplands,33,Populated croplands,Remote croplands → Populated croplands,50396,71,709.8028169014085,2826
+52,Populated woodlands,51,Residential woodlands,Populated woodlands → Residential woodlands,48280,67,720.5970149253732,1629
+61,Wild woodlands,43,Remote rangelands,Wild woodlands → Remote rangelands,47946,67,715.6119402985074,1774
+41,Residential rangelands,42,Populated rangelands,Residential rangelands → Populated rangelands,46285,53,873.3018867924528,2055
+23,Rainfed villages,22,Irrigated villages,Rainfed villages → Irrigated villages,39809,60,663.4833333333333,2483
+32,Residential rainfed croplands,34,Remote croplands,Residential rainfed croplands → Remote croplands,39547,69,573.1449275362319,1320
+32,Residential rainfed croplands,31,Residential irrigated croplands,Residential rainfed croplands → Residential irrigated croplands,39171,67,584.6417910447761,1976
+31,Residential irrigated croplands,32,Residential rainfed croplands,Residential irrigated croplands → Residential rainfed croplands,37804,67,564.2388059701492,2117
+51,Residential woodlands,52,Populated woodlands,Residential woodlands → Populated woodlands,36060,72,500.8333333333333,1820
+23,Rainfed villages,24,Pastoral villages,Rainfed villages → Pastoral villages,34303,59,581.4067796610169,1579
+12,Mixed settlements,11,Urban,Mixed settlements → Urban,32362,47,688.5531914893617,1458
+41,Residential rangelands,34,Remote croplands,Residential rangelands → Remote croplands,30930,65,475.84615384615387,1433
+42,Populated rangelands,34,Remote croplands,Populated rangelands → Remote croplands,30193,66,457.469696969697,1372
+24,Pastoral villages,23,Rainfed villages,Pastoral villages → Rainfed villages,27752,63,440.5079365079365,1552
+22,Irrigated villages,23,Rainfed villages,Irrigated villages → Rainfed villages,26838,50,536.76,2199
+34,Remote croplands,53,Remote woodlands,Remote croplands → Remote woodlands,26645,70,380.64285714285717,1102
+33,Populated croplands,32,Residential rainfed croplands,Populated croplands → Residential rainfed croplands,24695,54,457.31481481481484,2440
+24,Pastoral villages,12,Mixed settlements,Pastoral villages → Mixed settlements,23364,47,497.1063829787234,1309
+43,Remote rangelands,33,Populated croplands,Remote rangelands → Populated croplands,23312,66,353.2121212121212,1702
+33,Populated croplands,34,Remote croplands,Populated croplands → Remote croplands,23231,70,331.87142857142857,997
+43,Remote rangelands,32,Residential rainfed croplands,Remote rangelands → Residential rainfed croplands,20703,68,304.45588235294116,1145
+23,Rainfed villages,21,Rice villages,Rainfed villages → Rice villages,18160,52,349.2307692307692,781
+21,Rice villages,23,Rainfed villages,Rice villages → Rainfed villages,16125,57,282.89473684210526,973
+43,Remote rangelands,61,Wild woodlands,Remote rangelands → Wild woodlands,15854,66,240.21212121212122,629
+34,Remote croplands,41,Residential rangelands,Remote croplands → Residential rangelands,15679,69,227.231884057971,618
+32,Residential rainfed croplands,43,Remote rangelands,Residential rainfed croplands → Remote rangelands,14543,68,213.86764705882354,659
+23,Rainfed villages,11,Urban,Rainfed villages → Urban,14364,52,276.2307692307692,636
+32,Residential rainfed croplands,23,Rainfed villages,Residential rainfed croplands → Rainfed villages,13344,52,256.61538461538464,944
+23,Rainfed villages,32,Residential rainfed croplands,Rainfed villages → Residential rainfed croplands,12219,52,234.98076923076923,720
+34,Remote croplands,42,Populated rangelands,Remote croplands → Populated rangelands,11644,68,171.23529411764707,517
+54,Inhabited drylands,62,Wild drylands,Inhabited drylands → Wild drylands,11471,75,152.94666666666666,1235
+43,Remote rangelands,52,Populated woodlands,Remote rangelands → Populated woodlands,10572,53,199.47169811320754,618
+61,Wild woodlands,53,Remote woodlands,Wild woodlands → Remote woodlands,9419,44,214.0681818181818,2634
+21,Rice villages,22,Irrigated villages,Rice villages → Irrigated villages,8440,41,205.85365853658536,537
+53,Remote woodlands,42,Populated rangelands,Remote woodlands → Populated rangelands,8438,50,168.76,645
+31,Residential irrigated croplands,41,Residential rangelands,Residential irrigated croplands → Residential rangelands,7301,48,152.10416666666666,432
+41,Residential rangelands,31,Residential irrigated croplands,Residential rangelands → Residential irrigated croplands,6669,51,130.76470588235293,346
+53,Remote woodlands,34,Remote croplands,Remote woodlands → Remote croplands,6659,69,96.5072463768116,201
+42,Populated rangelands,51,Residential woodlands,Populated rangelands → Residential woodlands,6637,56,118.51785714285714,370
+62,Wild drylands,54,Inhabited drylands,Wild drylands → Inhabited drylands,6250,43,145.34883720930233,834
+52,Populated woodlands,41,Residential rangelands,Populated woodlands → Residential rangelands,5614,52,107.96153846153847,732
+62,Wild drylands,63,Ice,Wild drylands → Ice,5261,73,72.06849315068493,160
+33,Populated croplands,43,Remote rangelands,Populated croplands → Remote rangelands,4906,69,71.10144927536231,352
+22,Irrigated villages,21,Rice villages,Irrigated villages → Rice villages,4799,41,117.04878048780488,269
+31,Residential irrigated croplands,51,Residential woodlands,Residential irrigated croplands → Residential woodlands,4519,67,67.44776119402985,108
+42,Populated rangelands,32,Residential rainfed croplands,Populated rangelands → Residential rainfed croplands,4486,53,84.64150943396227,490
+41,Residential rangelands,33,Populated croplands,Residential rangelands → Populated croplands,4136,54,76.5925925925926,214
+54,Inhabited drylands,31,Residential irrigated croplands,Inhabited drylands → Residential irrigated croplands,3723,66,56.40909090909091,145
+22,Irrigated villages,12,Mixed settlements,Irrigated villages → Mixed settlements,3702,67,55.25373134328358,119
+12,Mixed settlements,51,Residential woodlands,Mixed settlements → Residential woodlands,3400,56,60.714285714285715,167
+51,Residential woodlands,12,Mixed settlements,Residential woodlands → Mixed settlements,3316,50,66.32,195
+21,Rice villages,12,Mixed settlements,Rice villages → Mixed settlements,3261,66,49.40909090909091,195
+63,Ice,62,Wild drylands,Ice → Wild drylands,3227,73,44.205479452054796,220
+34,Remote croplands,61,Wild woodlands,Remote croplands → Wild woodlands,3126,49,63.795918367346935,157
+41,Residential rangelands,24,Pastoral villages,Residential rangelands → Pastoral villages,3105,49,63.36734693877551,188
+41,Residential rangelands,52,Populated woodlands,Residential rangelands → Populated woodlands,3104,56,55.42857142857143,187
+51,Residential woodlands,42,Populated rangelands,Residential woodlands → Populated rangelands,2959,50,59.18,109
+11,Urban,23,Rainfed villages,Urban → Rainfed villages,2926,40,73.15,171
+12,Mixed settlements,22,Irrigated villages,Mixed settlements → Irrigated villages,2921,41,71.2439024390244,161
+31,Residential irrigated croplands,54,Inhabited drylands,Residential irrigated croplands → Inhabited drylands,2876,69,41.68115942028985,161
+12,Mixed settlements,21,Rice villages,Mixed settlements → Rice villages,2772,52,53.30769230769231,208
+51,Residential woodlands,31,Residential irrigated croplands,Residential woodlands → Residential irrigated croplands,2631,64,41.109375,119
+22,Irrigated villages,24,Pastoral villages,Irrigated villages → Pastoral villages,2548,36,70.77777777777777,183
+42,Populated rangelands,53,Remote woodlands,Populated rangelands → Remote woodlands,2540,59,43.05084745762712,147
+11,Urban,12,Mixed settlements,Urban → Mixed settlements,2456,40,61.4,135
+24,Pastoral villages,41,Residential rangelands,Pastoral villages → Residential rangelands,2345,34,68.97058823529412,134
+51,Residential woodlands,33,Populated croplands,Residential woodlands → Populated croplands,2150,55,39.09090909090909,109
+24,Pastoral villages,22,Irrigated villages,Pastoral villages → Irrigated villages,2103,33,63.72727272727273,158
+52,Populated woodlands,43,Remote rangelands,Populated woodlands → Remote rangelands,2035,40,50.875,137
+34,Remote croplands,31,Residential irrigated croplands,Remote croplands → Residential irrigated croplands,2034,59,34.47457627118644,140
+32,Residential rainfed croplands,52,Populated woodlands,Residential rainfed croplands → Populated woodlands,1775,54,32.870370370370374,193
+63,Ice,43,Remote rangelands,Ice → Remote rangelands,1725,49,35.204081632653065,64
+53,Remote woodlands,51,Residential woodlands,Remote woodlands → Residential woodlands,1597,35,45.628571428571426,241
+22,Irrigated villages,11,Urban,Irrigated villages → Urban,1396,41,34.048780487804876,149
+32,Residential rainfed croplands,42,Populated rangelands,Residential rainfed croplands → Populated rangelands,1367,55,24.854545454545455,112
+43,Remote rangelands,63,Ice,Remote rangelands → Ice,1293,44,29.386363636363637,74
+33,Populated croplands,51,Residential woodlands,Populated croplands → Residential woodlands,1244,30,41.46666666666667,112
+52,Populated woodlands,34,Remote croplands,Populated woodlands → Remote croplands,1198,46,26.043478260869566,95
+52,Populated woodlands,32,Residential rainfed croplands,Populated woodlands → Residential rainfed croplands,1081,49,22.06122448979592,87
+31,Residential irrigated croplands,33,Populated croplands,Residential irrigated croplands → Populated croplands,1061,34,31.205882352941178,59
+24,Pastoral villages,21,Rice villages,Pastoral villages → Rice villages,1037,39,26.58974358974359,98
+22,Irrigated villages,31,Residential irrigated croplands,Irrigated villages → Residential irrigated croplands,1024,30,34.13333333333333,64
+41,Residential rangelands,23,Rainfed villages,Residential rangelands → Rainfed villages,1024,45,22.755555555555556,100
+21,Rice villages,11,Urban,Rice villages → Urban,957,25,38.28,102
+54,Inhabited drylands,12,Mixed settlements,Inhabited drylands → Mixed settlements,953,52,18.326923076923077,39
+24,Pastoral villages,11,Urban,Pastoral villages → Urban,938,30,31.266666666666666,58
+62,Wild drylands,34,Remote croplands,Wild drylands → Remote croplands,928,48,19.333333333333332,38
+43,Remote rangelands,31,Residential irrigated croplands,Remote rangelands → Residential irrigated croplands,924,51,18.11764705882353,78
+31,Residential irrigated croplands,34,Remote croplands,Residential irrigated croplands → Remote croplands,839,65,12.907692307692308,37
+61,Wild woodlands,34,Remote croplands,Wild woodlands → Remote croplands,835,49,17.040816326530614,47
+23,Rainfed villages,41,Residential rangelands,Rainfed villages → Residential rangelands,819,50,16.38,100
+11,Urban,24,Pastoral villages,Urban → Pastoral villages,801,28,28.607142857142858,99
+31,Residential irrigated croplands,22,Irrigated villages,Residential irrigated croplands → Irrigated villages,790,30,26.333333333333332,50
+23,Rainfed villages,51,Residential woodlands,Rainfed villages → Residential woodlands,720,48,15,55
+21,Rice villages,24,Pastoral villages,Rice villages → Pastoral villages,719,35,20.542857142857144,55
+41,Residential rangelands,12,Mixed settlements,Residential rangelands → Mixed settlements,677,48,14.104166666666666,36
+12,Mixed settlements,54,Inhabited drylands,Mixed settlements → Inhabited drylands,662,39,16.974358974358974,31
+34,Remote croplands,62,Wild drylands,Remote croplands → Wild drylands,653,45,14.511111111111111,30
+12,Mixed settlements,32,Residential rainfed croplands,Mixed settlements → Residential rainfed croplands,643,37,17.37837837837838,109
+51,Residential woodlands,23,Rainfed villages,Residential woodlands → Rainfed villages,643,44,14.613636363636363,40
+32,Residential rainfed croplands,12,Mixed settlements,Residential rainfed croplands → Mixed settlements,631,57,11.070175438596491,55
+12,Mixed settlements,41,Residential rangelands,Mixed settlements → Residential rangelands,528,31,17.032258064516128,28
+33,Populated croplands,41,Residential rangelands,Populated croplands → Residential rangelands,516,26,19.846153846153847,40
+11,Urban,22,Irrigated villages,Urban → Irrigated villages,470,30,15.666666666666666,31
+33,Populated croplands,53,Remote woodlands,Populated croplands → Remote woodlands,399,29,13.758620689655173,44
+32,Residential rainfed croplands,24,Pastoral villages,Residential rainfed croplands → Pastoral villages,373,46,8.108695652173912,36
+34,Remote croplands,23,Rainfed villages,Remote croplands → Rainfed villages,349,39,8.948717948717949,39
+24,Pastoral villages,51,Residential woodlands,Pastoral villages → Residential woodlands,323,33,9.787878787878787,19
+52,Populated woodlands,61,Wild woodlands,Populated woodlands → Wild woodlands,304,4,76,99
+31,Residential irrigated croplands,43,Remote rangelands,Residential irrigated croplands → Remote rangelands,300,57,5.2631578947368425,13
+24,Pastoral villages,32,Residential rainfed croplands,Pastoral villages → Residential rainfed croplands,292,29,10.068965517241379,17
+53,Remote woodlands,41,Residential rangelands,Remote woodlands → Residential rangelands,283,5,56.6,212
+54,Inhabited drylands,63,Ice,Inhabited drylands → Ice,275,8,34.375,266
+33,Populated croplands,31,Residential irrigated croplands,Populated croplands → Residential irrigated croplands,227,27,8.407407407407407,14
+11,Urban,21,Rice villages,Urban → Rice villages,212,30,7.066666666666666,19
+23,Rainfed villages,54,Inhabited drylands,Rainfed villages → Inhabited drylands,197,32,6.15625,17
+51,Residential woodlands,24,Pastoral villages,Residential woodlands → Pastoral villages,195,40,4.875,20
+23,Rainfed villages,43,Remote rangelands,Rainfed villages → Remote rangelands,169,36,4.694444444444445,13
+54,Inhabited drylands,24,Pastoral villages,Inhabited drylands → Pastoral villages,156,38,4.105263157894737,9
+23,Rainfed villages,34,Remote croplands,Rainfed villages → Remote croplands,155,40,3.875,11
+34,Remote croplands,12,Mixed settlements,Remote croplands → Mixed settlements,144,52,2.769230769230769,10
+31,Residential irrigated croplands,23,Rainfed villages,Residential irrigated croplands → Rainfed villages,139,25,5.56,44
+21,Rice villages,31,Residential irrigated croplands,Rice villages → Residential irrigated croplands,125,26,4.8076923076923075,29
+43,Remote rangelands,12,Mixed settlements,Remote rangelands → Mixed settlements,125,39,3.2051282051282053,7
+31,Residential irrigated croplands,21,Rice villages,Residential irrigated croplands → Rice villages,121,27,4.481481481481482,32
+34,Remote croplands,52,Populated woodlands,Remote croplands → Populated woodlands,119,26,4.576923076923077,20
+32,Residential rainfed croplands,11,Urban,Residential rainfed croplands → Urban,117,27,4.333333333333333,7
+22,Irrigated villages,32,Residential rainfed croplands,Irrigated villages → Residential rainfed croplands,110,27,4.074074074074074,33
+23,Rainfed villages,31,Residential irrigated croplands,Rainfed villages → Residential irrigated croplands,105,33,3.1818181818181817,15
+12,Mixed settlements,34,Remote croplands,Mixed settlements → Remote croplands,102,32,3.1875,10
+43,Remote rangelands,23,Rainfed villages,Remote rangelands → Rainfed villages,102,23,4.434782608695652,13
+51,Residential woodlands,11,Urban,Residential woodlands → Urban,91,23,3.9565217391304346,7
+12,Mixed settlements,62,Wild drylands,Mixed settlements → Wild drylands,89,18,4.944444444444445,5
+54,Inhabited drylands,23,Rainfed villages,Inhabited drylands → Rainfed villages,87,22,3.9545454545454546,9
+43,Remote rangelands,24,Pastoral villages,Remote rangelands → Pastoral villages,86,33,2.606060606060606,9
+12,Mixed settlements,43,Remote rangelands,Mixed settlements → Remote rangelands,76,26,2.923076923076923,5
+32,Residential rainfed croplands,22,Irrigated villages,Residential rainfed croplands → Irrigated villages,67,25,2.68,6
+24,Pastoral villages,43,Remote rangelands,Pastoral villages → Remote rangelands,64,29,2.206896551724138,6
+53,Remote woodlands,32,Residential rainfed croplands,Remote woodlands → Residential rainfed croplands,56,13,4.3076923076923075,6
+52,Populated woodlands,23,Rainfed villages,Populated woodlands → Rainfed villages,54,20,2.7,4
+24,Pastoral villages,54,Inhabited drylands,Pastoral villages → Inhabited drylands,52,28,1.8571428571428572,6
+12,Mixed settlements,31,Residential irrigated croplands,Mixed settlements → Residential irrigated croplands,43,20,2.15,6
+51,Residential woodlands,61,Wild woodlands,Residential woodlands → Wild woodlands,39,4,9.75,17
+42,Populated rangelands,31,Residential irrigated croplands,Populated rangelands → Residential irrigated croplands,32,19,1.6842105263157894,3
+24,Pastoral villages,34,Remote croplands,Pastoral villages → Remote croplands,30,23,1.3043478260869565,2
+34,Remote croplands,24,Pastoral villages,Remote croplands → Pastoral villages,30,13,2.3076923076923075,5
+41,Residential rangelands,11,Urban,Residential rangelands → Urban,27,15,1.8,3
+11,Urban,51,Residential woodlands,Urban → Residential woodlands,23,13,1.7692307692307692,3
+21,Rice villages,32,Residential rainfed croplands,Rice villages → Residential rainfed croplands,22,7,3.142857142857143,9
+31,Residential irrigated croplands,24,Pastoral villages,Residential irrigated croplands → Pastoral villages,18,11,1.6363636363636365,3
+32,Residential rainfed croplands,21,Rice villages,Residential rainfed croplands → Rice villages,18,6,3,8
+51,Residential woodlands,34,Remote croplands,Residential woodlands → Remote croplands,18,2,9,10
+41,Residential rangelands,22,Irrigated villages,Residential rangelands → Irrigated villages,17,10,1.7,3
+22,Irrigated villages,34,Remote croplands,Irrigated villages → Remote croplands,14,14,1,1
+11,Urban,54,Inhabited drylands,Urban → Inhabited drylands,13,11,1.1818181818181819,2
+51,Residential woodlands,53,Remote woodlands,Residential woodlands → Remote woodlands,11,4,2.75,4
+31,Residential irrigated croplands,42,Populated rangelands,Residential irrigated croplands → Populated rangelands,10,9,1.1111111111111112,2
+52,Populated woodlands,12,Mixed settlements,Populated woodlands → Mixed settlements,10,8,1.25,2
+32,Residential rainfed croplands,62,Wild drylands,Residential rainfed croplands → Wild drylands,9,9,1,1
+62,Wild drylands,12,Mixed settlements,Wild drylands → Mixed settlements,9,1,9,9
+31,Residential irrigated croplands,12,Mixed settlements,Residential irrigated croplands → Mixed settlements,8,6,1.3333333333333333,2
+51,Residential woodlands,22,Irrigated villages,Residential woodlands → Irrigated villages,8,7,1.1428571428571428,2
+62,Wild drylands,42,Populated rangelands,Wild drylands → Populated rangelands,8,2,4,6
+33,Populated croplands,23,Rainfed villages,Populated croplands → Rainfed villages,7,5,1.4,3
+34,Remote croplands,63,Ice,Remote croplands → Ice,7,7,1,1
+41,Residential rangelands,21,Rice villages,Residential rangelands → Rice villages,7,6,1.1666666666666667,2
+43,Remote rangelands,51,Residential woodlands,Remote rangelands → Residential woodlands,7,1,7,7
+11,Urban,41,Residential rangelands,Urban → Residential rangelands,6,6,1,1
+22,Irrigated villages,41,Residential rangelands,Irrigated villages → Residential rangelands,6,5,1.2,2
+53,Remote woodlands,33,Populated croplands,Remote woodlands → Populated croplands,6,6,1,1
+61,Wild woodlands,52,Populated woodlands,Wild woodlands → Populated woodlands,5,1,5,5
+12,Mixed settlements,52,Populated woodlands,Mixed settlements → Populated woodlands,4,4,1,1
+12,Mixed settlements,61,Wild woodlands,Mixed settlements → Wild woodlands,4,4,1,1
+33,Populated croplands,12,Mixed settlements,Populated croplands → Mixed settlements,4,4,1,1
+34,Remote croplands,51,Residential woodlands,Remote croplands → Residential woodlands,4,1,4,4
+22,Irrigated villages,54,Inhabited drylands,Irrigated villages → Inhabited drylands,3,3,1,1
+24,Pastoral villages,31,Residential irrigated croplands,Pastoral villages → Residential irrigated croplands,3,3,1,1
+31,Residential irrigated croplands,52,Populated woodlands,Residential irrigated croplands → Populated woodlands,3,3,1,1
+11,Urban,32,Residential rainfed croplands,Urban → Residential rainfed croplands,2,2,1,1
+61,Wild woodlands,51,Residential woodlands,Wild woodlands → Residential woodlands,2,1,2,2
+11,Urban,34,Remote croplands,Urban → Remote croplands,1,1,1,1
+11,Urban,43,Remote rangelands,Urban → Remote rangelands,1,1,1,1
+11,Urban,62,Wild drylands,Urban → Wild drylands,1,1,1,1
+21,Rice villages,41,Residential rangelands,Rice villages → Residential rangelands,1,1,1,1
+34,Remote croplands,22,Irrigated villages,Remote croplands → Irrigated villages,1,1,1,1
+43,Remote rangelands,22,Irrigated villages,Remote rangelands → Irrigated villages,1,1,1,1
+51,Residential woodlands,21,Rice villages,Residential woodlands → Rice villages,1,1,1,1
+52,Populated woodlands,31,Residential irrigated croplands,Populated woodlands → Residential irrigated croplands,1,1,1,1
+54,Inhabited drylands,11,Urban,Inhabited drylands → Urban,1,1,1,1
+54,Inhabited drylands,22,Irrigated villages,Inhabited drylands → Irrigated villages,1,1,1,1
+63,Ice,34,Remote croplands,Ice → Remote croplands,1,1,1,1

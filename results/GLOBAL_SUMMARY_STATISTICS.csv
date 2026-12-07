@@ -1,0 +1,9 @@
+metric,value
+time_slices,75
+dgg_cells_per_slice,1429024
+highest_agreement,99.4429764650559
+highest_agreement_year,8000BC
+lowest_agreement,84.0915897843563
+lowest_agreement_year,1890AD
+highest_difference,15.9084102156437
+highest_difference_year,1890AD
