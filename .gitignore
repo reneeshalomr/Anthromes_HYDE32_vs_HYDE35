@@ -1,41 +1,61 @@
-# =========================
-# Large / raw HYDE datasets
-# =========================
-hyde_35/
-*.asc
-*.zip
 
-# =========================
-# Temporary / generated files
-# =========================
-tempfig/
-test_results/
-Screenshots/
-*.tmp
-*.log
+# HYDE 3.2 vs HYDE 3.5: Historical Anthrome Classification
 
-# =========================
-# Local / Windows files
-# =========================
-Thumbs.db
-.DS_Store
+## Overview
 
-# =========================
-# Local project archives
-# =========================
-Anthromes_2025_FINAL_FOR_ERLE.zip
-Dr_Erle_Anthromes_2025_Review.zip
+This repository contains the analysis code and selected results for evaluating how the HYDE 3.5 database update affects historical Anthrome classifications compared with HYDE 3.2.
 
-# =========================
-# Personal / temporary packaging
-# =========================
-ERLE_NEXT_PACKAGE/
+The analysis examines Anthrome classifications across 75 historical time slices from 10,000 BC to 2017 AD using the Anthromes 12K Dynamic Global Grid.
 
-# =========================
-# Intermediate extraction scripts
-# =========================
-EXTRACT_HYDE35_COMMON_YEARS.bat
-EXTRACT_HYDE35_COMMON_YEARS_v3.bat
-EXTRACT_HYDE35_COMMON_YEARS_v4.bat
-extract_hyde35_common_years.py
-extract_hyde35_common_years_v3.py
+The primary goal is to quantify where and when updated HYDE input data result in different Anthrome classifications, and to characterize the resulting changes in global, regional, and transition-level patterns.
+
+## Research Questions
+
+1. How much do Anthrome classifications change when HYDE 3.5 replaces HYDE 3.2?
+2. How does the magnitude of classification difference vary through time?
+3. Which Anthrome transitions account for the largest differences?
+4. Where geographically are classification differences concentrated?
+5. How do the changes vary among regions and potential vegetation zones?
+6. How do the updated classifications affect estimated Anthrome areas through time?
+
+## Data
+
+The analysis uses:
+
+- HYDE 3.2 historical land-use and population data
+- HYDE 3.5 historical land-use and population data
+- Anthromes 12K Dynamic Global Grid
+- Anthrome classification methodology developed by Ellis and collaborators
+
+Raw HYDE datasets are **not included in this repository** because of their size and data-distribution considerations. The analysis scripts reference the required input datasets locally.
+
+## Analysis
+
+The repository contains R scripts for:
+
+- Preparing HYDE 3.5 data
+- Converting HYDE data to the Anthromes grid
+- Classifying Anthromes
+- Comparing HYDE 3.2 and HYDE 3.5 classifications
+- Calculating global and regional differences
+- Calculating area-weighted differences
+- Analyzing Anthrome transitions
+- Generating historical time-series analyses
+- Producing publication figures
+- Generating historical Sankey diagrams
+- Performing quality-control and validation checks
+
+## Repository Structure
+
+```text
+.
+├── README.md
+├── .gitignore
+└── scripts/
+    ├── Data preparation
+    ├── Anthrome classification
+    ├── HYDE 3.2 vs HYDE 3.5 comparison
+    ├── Historical analysis
+    ├── Sankey generation
+    ├── Publication figures
+    └── Quality control
