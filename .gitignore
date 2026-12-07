@@ -1,0 +1,41 @@
+# =========================
+# Large / raw HYDE datasets
+# =========================
+hyde_35/
+*.asc
+*.zip
+
+# =========================
+# Temporary / generated files
+# =========================
+tempfig/
+test_results/
+Screenshots/
+*.tmp
+*.log
+
+# =========================
+# Local / Windows files
+# =========================
+Thumbs.db
+.DS_Store
+
+# =========================
+# Local project archives
+# =========================
+Anthromes_2025_FINAL_FOR_ERLE.zip
+Dr_Erle_Anthromes_2025_Review.zip
+
+# =========================
+# Personal / temporary packaging
+# =========================
+ERLE_NEXT_PACKAGE/
+
+# =========================
+# Intermediate extraction scripts
+# =========================
+EXTRACT_HYDE35_COMMON_YEARS.bat
+EXTRACT_HYDE35_COMMON_YEARS_v3.bat
+EXTRACT_HYDE35_COMMON_YEARS_v4.bat
+extract_hyde35_common_years.py
+extract_hyde35_common_years_v3.py
