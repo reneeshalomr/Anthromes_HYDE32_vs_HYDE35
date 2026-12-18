@@ -1,0 +1,15 @@
+# Raw source datasets and local paths
+raw_data/
+input_data/
+*.rds
+*.RData
+*.Rhistory
+.Rproj.user/
+
+# Local/generated archives
+*.zip
+*.7z
+
+# OS/editor files
+.DS_Store
+Thumbs.db

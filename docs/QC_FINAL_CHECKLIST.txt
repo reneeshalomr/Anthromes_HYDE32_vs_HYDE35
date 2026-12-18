@@ -1,0 +1,16 @@
+FINAL QC CHECKLIST
+
+[PASS] 75 historical time slices represented in the area-weighted Sankey stack.
+[PASS] Representative area-weighted Sankeys: 8000 BC, 1000 AD, 1890 AD, 2017 AD.
+[PASS] 2017 representative Sankey displays 29 pathways and 75.91% of changed area; Other = 24.09%.
+[PASS] Population-weighted Sankeys: 8000 BC, 1000 AD, 1890 AD, 2017 AD.
+[PASS] Population Sankey QC datasets contain zero NA mappings according to the project QC record.
+[PASS] Figure 1 annotation made legible and separated from plotted line.
+[PASS] Figure 5 first-point label 12 is legible, unboxed, and does not interrupt the blue line.
+[PASS] Figure 6 lowest-bar numeric label removed for readability.
+[PASS] Manuscript double-sign formatting artifacts removed.
+[PASS] Manuscript Figure 4 caption matches the 29-pathway / 75.9% displayed-area figure.
+[PASS] Manuscript preserves the dataset-sensitivity caveat and does not interpret reassignments as observed transitions.
+[PASS] Population results retain the caveat that they represent populations residing in differing cells.
+[PASS] AI disclosure and prompt record retained.
+[PASS] Main figures 1–8 and supporting Tables 1–2 included.
