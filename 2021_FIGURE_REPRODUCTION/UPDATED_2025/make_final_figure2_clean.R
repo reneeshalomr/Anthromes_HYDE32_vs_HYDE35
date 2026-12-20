@@ -5,6 +5,23 @@ r <- read_csv(
   show_col_types = FALSE
 )
 
+region_names <- c(
+  "Eurasia",
+  "Latin America and Caribbean",
+  "Near East",
+  "Africa",
+  "Asia",
+  "Europe",
+  "North America",
+  "Oceania"
+)
+
+r$region <- factor(
+  r$region,
+  levels = 1:8,
+  labels = region_names
+)
+
 p <- ggplot(r, aes(year, percent_land_area, fill = class)) +
   geom_col() +
   facet_wrap(~region, ncol = 2) +
@@ -32,4 +49,4 @@ ggsave(
   dpi = 300
 )
 
-cat("FINAL FIGURE 2 COMPLETE\n")
+cat("FIGURE 2 FIXED\n")
