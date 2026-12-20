@@ -8,7 +8,7 @@ original <- read_csv(
 )
 
 hyde35 <- read_csv(
-  "test_results/hyde35_2017_anthromes.csv",
+  "data/hyde35_2017_anthromes.csv",
   show_col_types = FALSE
 )
 
@@ -33,7 +33,10 @@ print(
 
 write_csv(
   comparison,
-  "test_results/hyde32_vs_hyde35_2017_comparison.csv"
+  "data/hyde32_vs_hyde35_2017_comparison.csv"
 )
 
 cat("\nSaved comparison file.\n")
+
+
+
