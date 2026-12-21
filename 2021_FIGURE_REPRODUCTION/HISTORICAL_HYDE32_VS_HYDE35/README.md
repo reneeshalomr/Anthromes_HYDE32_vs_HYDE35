@@ -56,7 +56,7 @@ Anthrome figures use the standard Ellis et al. Anthrome color palette.
 This folder is separate from:
 
 - `NICK_2021_REPRODUCTION` — reproduction of the original 2021 figures.
-- `2025_NICK_STYLE_REPRODUCTION` — updated HYDE 3.5 figures following the 2021 Nick Gauthier visual structure.
+- `2025_UPDATED_FIGURES` — updated HYDE 3.5 figures following the 2021 Nick Gauthier visual structure.
 - `2017_HYDE32_VS_HYDE35` — detailed 2017 HYDE 3.2 vs HYDE 3.5 comparison.
 
 Together these folders provide the 2021 reproduction, updated 2025 figures, focused 2017 comparison, and full historical comparison/time-course analyses.

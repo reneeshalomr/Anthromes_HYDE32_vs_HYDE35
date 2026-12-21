@@ -14,7 +14,7 @@ Figures:
 
 The figures are generated at 600 DPI using the original figure dimensions.
 
-## 2025_NICK_STYLE_REPRODUCTION
+## 2025_UPDATED_FIGURES
 
 Updated figures generated from HYDE 3.5 data following the visual structure and plotting conventions of the 2021 figures.
 
