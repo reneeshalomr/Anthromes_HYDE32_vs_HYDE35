@@ -367,7 +367,6 @@ The numerical results, figures, analyses, and scientific claims were generated f
 
 AI-generated text should not be treated as an independent source of numerical evidence.
 
-A reconstructed record of the major AI prompts used during manuscript development is maintained in the manuscript/reproducibility documentation for transparency.
 
 ---
 
