@@ -48,3 +48,26 @@ The displayed population shares are:
 
 ## Scientific interpretation safeguard
 Reassignment pathways are version-to-version classification differences at a common time slice. They should not be interpreted as observed historical land-use transitions. Population-weighted results measure the demographic context of classification sensitivity, not the number of people who experienced a documented transition.
+
+## Figure package validation
+
+The eight cross-year canonical filenames are present in the root `figures/`
+directory. The historical agreement chart is generated from the included
+75-row CSV and its line includes all time slices; the reproduction command and
+source are documented in `2021_FIGURE_REPRODUCTION/README.md`.
+
+The 2017 spatial figure was repaired from the original global map asset
+recovered in the adjacent `Anthromes_Research/Anthromes_2025` workspace. Its
+associated GeoPackage contains 160,183 changed DGG cells and matches the
+project's 2017 comparison CSV exactly on cell IDs and old/new class codes.
+The canonical map shows the original geographic distribution of changed
+cells; its source image is retained under
+`2021_FIGURE_REPRODUCTION/2017_HYDE32_VS_HYDE35/assets/` and can be recomposed
+with `python scripts/compose_2017_spatial_comparison.py`. The verified
+GeoPackage remains outside this repository.
+
+The 2021 canonical figures are verified original PNG copies, not fresh
+rerenders. The 2021 analytical implementation and inputs are absent, and the
+required R packages are unavailable in this environment, so no fresh
+reproduction is claimed. The 2025 PNGs are existing outputs of the included
+Nick-style R workflow; that workflow was not rerun here.
