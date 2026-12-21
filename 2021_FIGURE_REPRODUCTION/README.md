@@ -1,42 +1,33 @@
 ﻿# 2021 Anthromes Figure Reproduction
 
-This directory contains reproducible figure workflows associated with the 2021 Anthromes publication and updated HYDE 3.5 data.
+This directory contains the verified 2021 Anthromes reference figures and
+the clean 2025 reproduction workflow based on the 2021 Nick Gauthier
+plotting structure.
 
-## NICK_2021_REPRODUCTION
+## 2021_REPRODUCTION_FIGURES
 
-Reproduction of the original 2021 Anthromes figures using the original analysis workflow.
+Contains the original 2021 Anthromes figure assets from the verified
+2021 compendium.
 
-Figures:
+The 13 original PNG assets were copied directly from the source compendium
+and verified using SHA-256 hashes. All 13 matched exactly.
+
+## 2025_NICK_EXACT_REPRODUCTION
+
+Contains the final 2025 HYDE 3.5 reproduction of the three corresponding
+Nick-style analytical figures:
+
 - Figure 1 — Global Anthrome summary
 - Figure 2 — Regional Anthrome summary
 - Figure 3 — Biome Anthrome summary
-- Figure 4 — Anthrome legacies
 
-The figures are generated at 600 DPI using the original figure dimensions.
+These are the final 2025 reproduction figures.
 
-## 2025_UPDATED_FIGURES
+The workflow, supporting data, legend asset, and final PNG figures are kept
+together in this directory.
 
-Updated figures generated from HYDE 3.5 data following the visual structure and plotting conventions of the 2021 figures.
+## Important
 
-Figures:
-- Figure 1 — Global
-- Figure 2 — Regional
-- Figure 3 — Biome
-
-All three final figures are 600 DPI.
-
-The supporting HYDE 3.5 data are retained in:
-
-UPDATED_2025/data/
-
-This directory is an input dependency of the 2025 reproduction workflow.
-
-## 2017_HYDE32_VS_HYDE35
-
-Comparison of 2017 Anthromes classifications generated from HYDE 3.2 and HYDE 3.5, including transition and area-difference analyses.
-
-## Figure Quality
-
-The 2021 and 2025 Nick-style figures use 600 DPI PNG output consistent with the original 2021 plotting specifications.
-
-The 2017 HYDE comparison figures are maintained separately because they represent a distinct comparison analysis.
+The previous 2025_UPDATED_FIGURES workflow was removed because it contained
+duplicate figure outputs with incorrect/overlapping layout. It is not part
+of the final reproduction package.
