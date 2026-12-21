@@ -252,7 +252,7 @@ global_plot <- global_summary %>%
 ggsave(
   file.path(fig_dir, "Figure_1_Global.png"),
   global_plot,
-  width = 9,
+  width = 14,
   height = 3.5,
   dpi = 300,
   bg = "white"
