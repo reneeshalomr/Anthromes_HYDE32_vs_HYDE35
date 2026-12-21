@@ -1,7 +1,7 @@
 library(tidyverse)
 
-data_file <- "../UPDATED_2025/data/HYDE35_HISTORICAL_ANTHROME_AREA_TIMECOURSES_LONG.csv"
-pop_file <- "../UPDATED_2025/data/HYDE35_POPULATION_CURVE.csv"
+data_file <- "../HISTORICAL_HYDE32_VS_HYDE35/data/HYDE35_HISTORICAL_ANTHROME_AREA_TIMECOURSES_LONG.csv"
+pop_file <- "data/HYDE35_POPULATION_CURVE.csv"
 out_dir <- "figures"
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 

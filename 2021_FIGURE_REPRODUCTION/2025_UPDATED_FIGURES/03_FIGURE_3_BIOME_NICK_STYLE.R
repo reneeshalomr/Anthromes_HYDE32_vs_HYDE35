@@ -2,9 +2,9 @@ library(tidyverse)
 library(patchwork)
 library(magick)
 
-summary_file <- "C:/Users/renee/OneDrive/Pictures/Desktop/Anthromes_Research/Anthromes_2025/FINAL_FOR_ERLE/DATA_SUMMARIES/temp_biome_summary.csv"
+summary_file <- "data/HYDE35_BIOME_SUMMARY.csv"
 pop_file <- "data/HYDE35_POPULATION_BIOME_CURVES.csv"
-legend_file <- "C:/Users/renee/OneDrive/Pictures/Desktop/Anthromes_Research/Original_compendium/dataverse_files/anthromes/analysis/figures/anthromes_legend_4_vertical_2021_01_18.png"
+legend_file <- "assets/anthromes_legend_4_vertical_2021_01_18.png"
 
 out_dir <- "figures"
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)

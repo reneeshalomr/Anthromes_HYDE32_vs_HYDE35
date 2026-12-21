@@ -1,6 +1,6 @@
 library(tidyverse)
 
-project <- "C:/Users/renee/OneDrive/Pictures/Desktop/Anthromes_Research/Anthromes_2025"
+project <- "../.."
 rds_dir <- file.path(project, "test_results")
 fixed_file <- file.path(project, "data_inventory/fixed_inputs/fixed_inputs.csv")
 out_dir <- "data"
