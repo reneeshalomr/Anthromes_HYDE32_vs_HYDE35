@@ -252,7 +252,7 @@ if (file.exists(legend_file)) {
 ggsave(
   file.path(
     out_dir,
-    "Figure_2_Regional_UPDATED_2025_NICK_STYLE.png"
+    "Figure_2_Regional.png"
   ),
   fig2,
   width = 9,

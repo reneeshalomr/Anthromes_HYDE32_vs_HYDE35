@@ -221,7 +221,7 @@ if (file.exists(legend_file)) {
 ggsave(
   file.path(
     out_dir,
-    "Figure_3_Biome_UPDATED_2025_NICK_STYLE.png"
+    "Figure_3_Biome.png"
   ),
   fig3,
   width = 9,

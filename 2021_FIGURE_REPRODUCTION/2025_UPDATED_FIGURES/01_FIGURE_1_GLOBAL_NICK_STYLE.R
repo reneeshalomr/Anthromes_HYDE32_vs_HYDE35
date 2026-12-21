@@ -53,6 +53,6 @@ p <- ggplot(x,aes(time_step,percent_land_area)) +
         axis.line.y=element_blank(),axis.text=element_text(size=rel(.7)),
         panel.border=element_rect(colour="grey20",fill=NA,linewidth=1))
 
-ggsave(file.path(out_dir,"Figure_1_Global_UPDATED_2025_NICK_STYLE.png"),
+ggsave(file.path(out_dir,"Figure_1_Global.png"),
        p,width=9,height=3.5,dpi=600,bg="white")
 cat("Figure 1 complete.\n")
